@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Search Cars";
+}
+
+<h2>Search Cars</h2>
+
+
+<form asp-controller="Cars" asp-action="SearchByOwner" method="post">
+    <input type="text" name="ownerName" placeholder="Search by owner" />
+    <button type="submit">Search</button>
+</form>
+
+
+<form asp-controller="Cars" asp-action="SearchByBrand" method="post">
+    <input type="text" name="brand" placeholder="Search by brand" />
+    <button type="submit">Search</button>
+</form>
+
+
+<form asp-controller="Cars" asp-action="SearchByDealer" method="post">
+    <input type="text" name="dealer" placeholder="Search by dealer" />
+    <button type="submit">Search</button>
+</form>
+
+<hr />
+
+
+<a asp-controller="Cars" asp-action="AllCars">Show all cars</a> |
+<a asp-controller="Cars" asp-action="CarsWithOwners">Cars + Owners</a> |
+<a asp-controller="Cars" asp-action="CarsWithDealers">Cars + Dealers</a>
